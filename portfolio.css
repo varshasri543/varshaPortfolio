@@ -1,0 +1,370 @@
+/* ------------------------------
+   Global Styles
+------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fff0f5, #f0f8ff);
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ------------------------------
+   Navbar
+------------------------------ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #7b2ff7;
+  text-shadow: 0 0 10px #7b2ff7, 0 0 20px #f107a3;
+  animation: logoGlow 3s infinite alternate;
+}
+
+@keyframes logoGlow {
+  from { text-shadow: 0 0 5px #7b2ff7; }
+  to { text-shadow: 0 0 25px #f107a3, 0 0 45px #ff00ff; }
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #7b2ff7;
+  text-shadow: 0 0 10px #f107a3;
+}
+
+.btn {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  box-shadow: 0 0 15px #7b2ff7, 0 0 25px #f107a3;
+}
+
+/* ------------------------------
+   Hero Section
+------------------------------ */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: white;
+  position: relative;
+  animation: fadeIn 2s ease;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: slideDown 1s ease;
+}
+
+.highlight {
+  color: #ffeb3b;
+  text-shadow: 0 0 15px #fff176;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background: white;
+  color: #7b2ff7;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #f3e8ff;
+  box-shadow: 0 0 15px #fff;
+  transform: scale(1.05);
+}
+
+/* ------------------------------
+   Profile Photo
+------------------------------ */
+
+
+/* ------------------------------
+   Section Common Styles
+------------------------------ */
+.profile-photo {
+  display: flex;
+  justify-content: center;
+  margin-top: -3rem;
+  animation: fadeInUp 2s ease;
+}
+
+.profile-photo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 0 25px rgba(241, 7, 163, 0.6);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-photo img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 35px rgba(123, 47, 247, 0.8);
+}
+
+.section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+  animation: fadeInUp 1.5s ease;
+}
+
+.section h2 {
+  color: #7b2ff7;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  text-shadow: 0 0 15px #d6a8ff;
+}
+
+/* ------------------------------
+   About Section
+------------------------------ */
+#about p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* ------------------------------
+   Projects Section
+------------------------------ */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 260px;
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px #d6a8ff;
+}
+
+/* ------------------------------
+   Skills Section
+------------------------------ */
+.skills span {
+  display: inline-block;
+  background: linear-gradient(90deg, #e0bbff, #b388ff);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: transform 0.3s ease;
+}
+
+.skills span:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 15px #b388ff;
+}
+
+/* ------------------------------
+   Certifications Section
+------------------------------ */
+.certifications {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  animation: fadeIn 1.5s ease;
+}
+
+.certifications h2 {
+  color: #ff66cc;
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px #ff66cc, 0 0 25px #ff3399;
+  animation: glowPulse 2s infinite alternate;
+}
+
+.certifications p {
+  color: #ddd;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.cert-card {
+  background: linear-gradient(135deg, #ff6600, #ff0099);
+  border-radius: 20px;
+  color: #fff;
+  width: 220px;
+  padding: 25px 15px;
+  text-decoration: none;
+  box-shadow: 0 0 25px rgba(255, 0, 153, 0.5);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeInUp 1s ease both;
+}
+
+.cert-card:hover {
+  transform: scale(1.15) rotate(3deg);
+  box-shadow: 0 0 40px #fff, 0 0 60px #ff3399;
+}
+
+.cert-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #fff;
+}
+
+.cert-card p {
+  font-size: 14px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   Hobbies Section
+------------------------------ */
+#hobbies .skills span {
+  background: linear-gradient(90deg, #f48fb1, #ce93d8);
+}
+
+/* ------------------------------
+   Contact Section
+------------------------------ */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 2rem auto;
+  gap: 1rem;
+}
+
+#contact input,
+#contact textarea {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#contact textarea {
+  resize: none;
+  height: 100px;
+}
+
+#contact button {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+#contact button:hover {
+  box-shadow: 0 0 20px #f107a3;
+}
+
+.contact-links a {
+  display: inline-block;
+  margin: 0.5rem;
+  text-decoration: none;
+  color: #7b2ff7;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.contact-links a:hover {
+  text-shadow: 0 0 10px #f107a3;
+}
+
+/* ------------------------------
+   Footer
+------------------------------ */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f3f4f6;
+  color: #555;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ------------------------------
+   Animations
+------------------------------ */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glowPulse {
+  from { text-shadow: 0 0 10px #ff00cc; }
+  to { text-shadow: 0 0 30px #ff6600; }
+}
